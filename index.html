@@ -28,7 +28,7 @@ function dikhao() {
     if (p.bimari.toLowerCase().includes(shabd)) {
       list.innerHTML += "<div class='card'><h2>" + p.bimari + "</h2>" +
         "<p><b>Benefit:</b> " + p.point + "</p>" +
-        "<p><b>Place:</b> " + p.jagah + "</p>" +
+        "<p><b>Kaise karein:</b> " + p.jagah.replace("Kaise karein: ", "") + "</p>" +
         "<p><b>Samay:</b> " + p.samay + "</p></div>";
     }
   });

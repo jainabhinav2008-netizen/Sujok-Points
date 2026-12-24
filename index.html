@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sujok Points</title>
+<title>Pranayam</title>
 <style>
 body { font-family: sans-serif; margin: 16px; background: #f5f5f5; }
 h1 { text-align: center; }
-input { width: 100%; padding: 12px; font-size: 18px; box-sizing: border-box; border-radius: 8px; border: 1px solid #999; }
+input { width: 100%; padding: 12px; font-size: 18px; box-sizing: border-box; border-radius: 10px; border: 1px solid #ccc; }
 .card { background: white; padding: 16px; margin-top: 14px; border-radius: 10px; }
 .card h2 { margin: 0 0 8px 0; }
 .card p { margin: 6px 0; font-size: 17px; }
 </style>
 </head>
 <body>
-<h1>Sujok Points</h1>
-<input id="search" placeholder="Bimari likho, jaise sir dard">
+<h1>Pranayam</h1>
+<input id="search" placeholder="Pranayam likho, jaise Kapalbhati">
 <div id="list"></div>
 <script src="points.js"></script>
 <script>
@@ -26,11 +26,11 @@ function dikhao() {
   list.innerHTML = "";
   points.forEach(function(p) {
     if (p.bimari.toLowerCase().includes(shabd)) {
-      list.innerHTML += "<div class='card'><h2>" + p.bimari + "</h2>"
-        + "<p><b>Point:</b> " + p.point + "</p>"
-        + "<p><b>Jagah:</b> " + p.jagah + "</p>"
-        + "<p><b>Magnet:</b> " + p.magnet + "</p>"
-        + "<p><b>Samay:</b> " + p.samay + "</p></div>";
+      list.innerHTML += "<div class='card'><h2>" + p.bimari + "</h2>" +
+        "<p><b>Benefit:</b> " + p.point + "</p>" +
+        "<p><b>Place:</b> " + p.jagah + "</p>" +
+        "<p><b>Yoga mat:</b> " + p.magnet + "</p>" +
+        "<p><b>Samay:</b> " + p.samay + "</p></div>";
     }
   });
 }
